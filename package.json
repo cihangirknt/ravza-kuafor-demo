@@ -1,0 +1,14 @@
+{
+  "name": "ravza-kuafor-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ravza Kuaför Konya — Sinematik Web Sitesi ve Canlı Randevu Sistemi Demosu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api-test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

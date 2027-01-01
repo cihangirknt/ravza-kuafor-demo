@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Bakım ve Tasarım Uzmanı temsili portre">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#282d38" />
+      <stop offset="56%" stop-color="#151922" />
+      <stop offset="100%" stop-color="#0b0d12" />
+    </radialGradient>
+    <radialGradient id="rim3" cx="54%" cy="26%" r="50%">
+      <stop offset="0%" stop-color="#dfac48" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#dfac48" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0d08a" />
+      <stop offset="52%" stop-color="#dfac48" />
+      <stop offset="100%" stop-color="#a8751d" />
+    </linearGradient>
+    <linearGradient id="suit3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2029" />
+      <stop offset="100%" stop-color="#0e1117" />
+    </linearGradient>
+    <linearGradient id="skin3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383e49" />
+      <stop offset="100%" stop-color="#1f232c" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)" />
+  <rect width="600" height="600" fill="url(#rim3)" />
+  <rect x="24" y="24" width="552" height="552" rx="14" fill="none" stroke="url(#gold3)" stroke-opacity="0.24" stroke-width="1.2" />
+  <circle cx="300" cy="240" r="142" fill="none" stroke="url(#gold3)" stroke-opacity="0.16" stroke-width="1" />
+  <path d="M136 560 C142 448 206 390 268 378 L300 398 L332 378 C394 390 458 448 464 560 Z" fill="url(#suit3)" stroke="url(#gold3)" stroke-opacity="0.26" stroke-width="1.2" />
+  <!-- Minimalist turtleneck / care tunic collar -->
+  <path d="M270 366 C278 394 322 394 330 366 L336 394 C318 418 282 418 264 394 Z" fill="#13161e" stroke="url(#gold3)" stroke-opacity="0.34" stroke-width="1.2" />
+  <path d="M276 338 L276 376 L300 392 L324 376 L324 338 Z" fill="url(#skin3)" />
+  <!-- Head & textured crop silhouette -->
+  <path d="M237 228 C235 168 262 142 300 142 C338 142 365 168 363 228 C361 282 340 335 300 341 C260 335 239 282 237 228 Z" fill="url(#skin3)" stroke="url(#gold3)" stroke-opacity="0.34" stroke-width="1.2" />
+  <path d="M234 212 C233 158 260 128 300 128 C340 128 367 158 366 212 C356 176 336 164 300 162 C264 164 244 176 234 212 Z" fill="#12151c" stroke="url(#gold3)" stroke-opacity="0.22" stroke-width="1" />
+  <path d="M244 274 C256 318 276 339 300 341 C324 339 344 318 356 274 C342 292 324 300 300 300 C276 300 258 292 244 274 Z" fill="#13161d" fill-opacity="0.68" />
+  <!-- Fine gold diamond/care emblem -->
+  <g transform="translate(466, 98)" fill="none" stroke="url(#gold3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.78">
+    <path d="M0 -20 L5 -5 L20 0 L5 5 L0 20 L-5 5 L-20 0 L-5 -5 Z" />
+  </g>
+  <line x1="210" y1="506" x2="390" y2="506" stroke="url(#gold3)" stroke-opacity="0.35" stroke-width="1" />
+  <text x="300" y="534" text-anchor="middle" fill="#e6c478" fill-opacity="0.72" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="5">TEMSİLİ</text>
+</svg>

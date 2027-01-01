@@ -1,0 +1,7 @@
+# Runtime data & local artifacts
+data/appointments.json
+data/notifications.json
+*.tmp
+node_modules/
+.DS_Store
+Thumbs.db

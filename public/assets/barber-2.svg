@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Kıdemli Stilist temsili portre">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#272c36" />
+      <stop offset="56%" stop-color="#151921" />
+      <stop offset="100%" stop-color="#0b0d12" />
+    </radialGradient>
+    <radialGradient id="rim2" cx="46%" cy="26%" r="50%">
+      <stop offset="0%" stop-color="#dfac48" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#dfac48" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0d08a" />
+      <stop offset="52%" stop-color="#dfac48" />
+      <stop offset="100%" stop-color="#a8751d" />
+    </linearGradient>
+    <linearGradient id="suit2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1f28" />
+      <stop offset="100%" stop-color="#0d1016" />
+    </linearGradient>
+    <linearGradient id="skin2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#373c47" />
+      <stop offset="100%" stop-color="#1e222b" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)" />
+  <rect width="600" height="600" fill="url(#rim2)" />
+  <rect x="24" y="24" width="552" height="552" rx="14" fill="none" stroke="url(#gold2)" stroke-opacity="0.24" stroke-width="1.2" />
+  <circle cx="300" cy="240" r="142" fill="none" stroke="url(#gold2)" stroke-opacity="0.16" stroke-width="1" />
+  <path d="M132 560 C138 446 202 388 266 376 L300 404 L334 376 C398 388 462 446 468 560 Z" fill="url(#suit2)" stroke="url(#gold2)" stroke-opacity="0.26" stroke-width="1.2" />
+  <path d="M262 376 L300 434 L338 376" fill="none" stroke="url(#gold2)" stroke-opacity="0.45" stroke-width="1.4" />
+  <!-- Barber apron strap line -->
+  <path d="M226 392 L240 560 M374 392 L360 560" stroke="url(#gold2)" stroke-opacity="0.22" stroke-width="1.4" />
+  <path d="M276 340 L276 392 L300 412 L324 392 L324 340 Z" fill="url(#skin2)" />
+  <!-- Head & classic side-part hairstyle -->
+  <path d="M238 228 C236 168 262 142 300 142 C338 142 364 168 362 228 C360 282 340 334 300 340 C260 334 240 282 238 228 Z" fill="url(#skin2)" stroke="url(#gold2)" stroke-opacity="0.34" stroke-width="1.2" />
+  <path d="M233 218 C230 158 260 124 304 124 C348 124 370 154 367 212 C352 178 334 164 294 162 C264 160 246 180 233 218 Z" fill="#12151c" stroke="url(#gold2)" stroke-opacity="0.22" stroke-width="1" />
+  <path d="M250 284 C260 318 278 338 300 340 C322 338 340 318 350 284 C334 296 318 302 300 302 C282 302 266 296 250 284 Z" fill="#141820" fill-opacity="0.62" />
+  <!-- Fine gold straight razor / comb emblem -->
+  <g transform="translate(466, 98)" fill="none" stroke="url(#gold2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.78">
+    <path d="M-20 -10 L18 14" />
+    <path d="M-16 14 L18 -12" />
+    <line x1="-10" y1="9" x2="-6" y2="15" />
+    <line x1="-3" y1="4" x2="1" y2="10" />
+    <line x1="4" y1="-1" x2="8" y2="5" />
+    <line x1="11" y1="-6" x2="15" y2="0" />
+  </g>
+  <line x1="210" y1="506" x2="390" y2="506" stroke="url(#gold2)" stroke-opacity="0.35" stroke-width="1" />
+  <text x="300" y="534" text-anchor="middle" fill="#e6c478" fill-opacity="0.72" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="5">TEMSİLİ</text>
+</svg>
