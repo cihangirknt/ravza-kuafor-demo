@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#06070a" />
+  <meta
+    name="description"
+    content="Ravza Erkek Kuaförü Konya (Selçuklu) — 4.9★ Google puanlı, Power Hair Fest 2 ödüllü erkek saç kesimi, sakal tasarımı ve VIP bakım stüdyosu. Canlı müsait saatlerle anında randevu alın."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Ravza Erkek Kuaförü" />
+  <meta property="og:title" content="Ravza Erkek Kuaförü · Konya | Online Randevu &amp; Tasarım Stüdyosu" />
+  <meta property="og:description" content="4.9★ Google puanlı, Power Hair Fest 2 ödüllü erkek saç &amp; sakal tasarım stüdyosu. Müsait saati seçin, anında randevu alın." />
+  <meta property="og:url" content="https://cihangirknt.github.io/ravza-kuafor-demo/" />
+  <meta property="og:image" content="https://cihangirknt.github.io/ravza-kuafor-demo/assets/logo-ravza.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ravza Erkek Kuaförü · Konya" />
+  <meta name="twitter:description" content="Ödüllü saç &amp; sakal tasarım stüdyosu — Online randevu sistemi demosu." />
+  <meta name="twitter:image" content="https://cihangirknt.github.io/ravza-kuafor-demo/assets/logo-ravza.jpg" />
+  <title>Ravza Erkek Kuaförü · Selçuklu / Konya | Ödüllü Saç &amp; Sakal Tasarım Stüdyosu</title>
+
+  <link rel="icon" href="assets/logo-ravza.jpg" type="image/jpeg" />
+  <link rel="preload" as="image" href="assets/logo-ravza.jpg" fetchpriority="high" />
+  <link
+    rel="apple-touch-icon"
+    href="assets/logo-ravza.jpg"
+  />
+
+  <!-- Google Fonts (latin-ext Türkçe tam destekli) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#randevu">Doğrudan randevu bölümüne atla</a>
+
+  <!-- =========================================================
+       1. SİNEMATİK AÇILIŞ PERDESİ (#introOverlay)
+       ========================================================= -->
+  <div
+    id="introOverlay"
+    class="intro-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Ravza Kuaför açılış ekranı"
+  >
+    <div class="intro-curtain intro-curtain--top" aria-hidden="true"></div>
+    <div class="intro-curtain intro-curtain--bottom" aria-hidden="true"></div>
+    <div class="intro-split-beam" aria-hidden="true"></div>
+
+    <div class="intro-ambient" aria-hidden="true"></div>
+
+    <div class="intro-stage">
+      <div class="intro-logo-wrap">
+        <img
+          src="assets/logo-ravza.jpg"
+          alt="Ravza Kuaför"
+          class="intro-logo-img"
+          width="640"
+          height="640"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <span class="intro-logo-vignette" aria-hidden="true"></span>
+        <span class="intro-logo-shimmer" aria-hidden="true"></span>
+      </div>
+
+      <p class="intro-eyebrow">
+        <span class="intro-eyebrow-line" aria-hidden="true"></span>
+        <span>RAVZA KUAFÖR &middot; KONYA</span>
+        <span class="intro-eyebrow-line" aria-hidden="true"></span>
+      </p>
+      <p class="intro-subtitle">Saç &amp; Sakal Tasarımında Ödüllü İmza</p>
+
+      <div class="intro-progress-track" aria-hidden="true">
+        <span class="intro-progress-fill"></span>
+      </div>
+    </div>
+
+    <button
+      id="introSkipBtn"
+      type="button"
+      class="intro-skip-btn"
+      aria-label="Açılış ekranını geç"
+    >
+      <span>Geç</span>
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       2. KAYDIRDIKÇA DEĞİŞEN ARKA PLAN SAHNESİ (#backdropStage)
+       ========================================================= -->
+  <div id="backdropStage" class="backdrop-stage" aria-hidden="true">
+    <!-- Sahne 1: Derin Obsidian Stüdyo & Sıcak Altın Spot Işığı -->
+    <div class="backdrop-layer backdrop-layer--hero is-active" data-scene="hero">
+      <div class="hero-obsidian-glow"></div>
+      <div class="hero-obsidian-grid"></div>
+      <div class="backdrop-scrim backdrop-scrim--hero"></div>
+    </div>
+
+    <!-- Sahne 2: Yarışma / Sahne Saç Kesimi (2. fotoğraf) -->
+    <div class="backdrop-layer backdrop-layer--craft" data-scene="craft">
+      <img
+        src="assets/bg-kesim.jpg"
+        alt=""
+        loading="eager"
+        decoding="async"
+      />
+      <div class="backdrop-scrim backdrop-scrim--craft"></div>
+    </div>
+
+    <!-- Sahne 3: Power Hair Fest 2 Ödül ve Madalya (3. fotoğraf) -->
+    <div class="backdrop-layer backdrop-layer--awards" data-scene="awards">
+      <img
+        src="assets/bg-odul.jpg"
+        alt=""
+        loading="eager"
+        decoding="async"
+      />
+      <div class="backdrop-scrim backdrop-scrim--awards"></div>
+    </div>
+
+    <div class="backdrop-grain"></div>
+    <div class="backdrop-vignette"></div>
+  </div>
+
+  <!-- =========================================================
+       3. ÜST SCROLL İLERLEME ÇUBUĞU & SAĞ SAHNE RAYI
+       ========================================================= -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+  </div>
+
+  <nav class="scene-rail" aria-label="Sayfa sahneleri">
+    <a class="scene-rail-item is-active" href="#giris" data-rail-scene="hero">
+      <span class="scene-rail-dot" aria-hidden="true"></span>
+      <span class="scene-rail-label">Giriş</span>
+    </a>
+    <a class="scene-rail-item" href="#hizmetler" data-rail-scene="craft">
+      <span class="scene-rail-dot" aria-hidden="true"></span>
+      <span class="scene-rail-label">Zanaat</span>
+    </a>
+    <a class="scene-rail-item" href="#ekip" data-rail-scene="awards">
+      <span class="scene-rail-dot" aria-hidden="true"></span>
+      <span class="scene-rail-label">Ödül</span>
+    </a>
+    <a class="scene-rail-item" href="#yorumlar" data-rail-scene="reviews">
+      <span class="scene-rail-dot" aria-hidden="true"></span>
+      <span class="scene-rail-label">Yorumlar</span>
+    </a>
+    <a class="scene-rail-item" href="#randevu" data-rail-scene="booking">
+      <span class="scene-rail-dot" aria-hidden="true"></span>
+      <span class="scene-rail-label">Randevu</span>
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       4. HEADER / NAVBAR
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#giris" aria-label="Ravza Kuaför Ana Sayfa">
+        <span class="brand-emblem">
+          <img
+            src="assets/logo-ravza.jpg"
+            alt="Ravza Kuaför logo"
+            width="44"
+            height="44"
+            decoding="async"
+          />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">RAVZA KUAFÖR</span>
+          <span class="brand-city">KONYA &middot; STUDIO</span>
+        </span>
+      </a>
+
+      <nav id="navLinks" class="nav-links" aria-label="Ana menü">
+        <a class="nav-link" href="#hizmetler">Hizmetler</a>
+        <a class="nav-link" href="#ekip">Ustalar</a>
+        <a class="nav-link" href="#yorumlar">Yorumlar</a>
+        <a class="nav-link" href="#randevu">Randevu Al</a>
+        <a class="nav-link" href="#iletisim">İletişim</a>
+
+        <div class="nav-mobile-actions">
+          <a class="btn btn-outline btn-sm btn-full" href="panel.html">
+            Kuaför Paneli
+          </a>
+          <a class="btn btn-gold btn-sm btn-full" href="#randevu">
+            Hemen Randevu Al
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          id="openPanelLink"
+          class="panel-link"
+          href="panel.html"
+          aria-label="Kuaför panelini aç"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="17" rx="2" />
+            <path d="M16 2v4M8 2v4M3 10h18" />
+          </svg>
+          <span class="panel-link-text">Kuaför Paneli</span>
+          <span id="navNotifCount" class="notif-badge" aria-live="polite" aria-label="Okunmamış bildirim sayısı">0</span>
+        </a>
+
+        <a class="btn btn-gold btn-sm header-cta" href="#randevu">Randevu Al</a>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Menüyü aç"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         5. HERO BÖLÜMÜ (#giris)
+         ========================================================= -->
+    <section id="giris" class="hero-section" data-bg-scene="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-status-row">
+            <div class="award-pill">
+              <span class="award-pill-dot" aria-hidden="true"></span>
+              <span>POWER HAIR FEST 2 ÖDÜLLÜ &middot; 4.9&#9733; KONYA</span>
+            </div>
+
+            <div id="openStatusPill" class="open-status-pill is-open" role="status" aria-live="polite">
+              <span class="status-pulse" aria-hidden="true"></span>
+              <span class="open-status-text">Şu An Açık &middot; 21:00'e Kadar</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Tarzınız Bir İmzadır,<br />
+            <span class="gold-text">Kusursuz Kesim</span> Bir Zanaat.
+          </h1>
+
+          <p class="hero-lead">
+            Konya'da modern saç kesimi, sakal tasarımı ve VIP bakım deneyimi.
+            Dilediğiniz ustayı, hizmeti ve müsait saati saniyeler içinde seçin;
+            çakışmasız canlı takvimle koltuğunuz anında ayrılsın.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold btn-lg" href="#randevu">
+              <span>Hemen Randevu Al</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="#hizmetler">
+              Hizmetleri Keşfet
+            </a>
+          </div>
+
+          <div id="nextAvailableRibbon" class="next-available-ribbon glass-card" aria-live="polite">
+            <div class="next-available-info">
+              <span class="next-available-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </span>
+              <span id="nextAvailableText" class="next-available-text">En yakın müsait saat kontrol ediliyor...</span>
+            </div>
+            <button id="nextAvailableBtn" type="button" class="btn btn-gold btn-sm next-available-btn">
+              Hemen Yakala
+            </button>
+          </div>
+
+          <dl class="hero-meta-strip" aria-label="Stüdyo bilgileri">
+            <div class="hero-meta-item">
+              <dt>Çalışma Saatleri</dt>
+              <dd class="tabular">Pzt – Cmt &middot; 09:00 – 21:00</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Telefon</dt>
+              <dd class="tabular">
+                <a href="tel:+905061464157">0 (506) 146 41 57</a>
+              </dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Instagram</dt>
+              <dd>
+                <a href="https://www.instagram.com/ravzakuaforkonya/" target="_blank" rel="noopener">@ravzakuaforkonya</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-showcase" aria-label="Ravza Kuaför marka vitrini">
+          <div class="hero-emblem-card glass-card">
+            <div class="hero-emblem-frame">
+              <img
+                src="assets/logo-ravza.jpg"
+                alt="Ravza Kuaför 3D altın logo"
+                width="640"
+                height="640"
+                decoding="async"
+                fetchpriority="high"
+              />
+              <span class="emblem-corner emblem-corner--tl" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--tr" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--bl" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--br" aria-hidden="true"></span>
+            </div>
+
+            <div class="hero-emblem-caption">
+              <span class="caption-kicker">Signature Grooming</span>
+              <span class="caption-title">Makasın Zarafeti, Ustanın İmzası</span>
+            </div>
+          </div>
+
+          <div class="hero-trust-grid">
+            <div class="trust-card glass-card">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </span>
+              <div>
+                <strong>Canlı Müsaitlik</strong>
+                <span>Dolu saatler kilitlidir</span>
+              </div>
+            </div>
+
+            <div class="trust-card glass-card">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17l-5.9 3 1.2-6.5L2.5 8.9 9.1 8z" />
+                </svg>
+              </span>
+              <div>
+                <strong>Ödüllü Zanaat</strong>
+                <span>Power Hair Fest 2</span>
+              </div>
+            </div>
+
+            <a
+              class="trust-card glass-card trust-card--link"
+              href="https://www.instagram.com/ravzakuaforkonya/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <div>
+                <strong>@ravzakuaforkonya</strong>
+                <span>Güncel saç tasarımları</span>
+              </div>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <a class="scroll-cue" href="#hizmetler" aria-label="Hizmetlere kaydır">
+        <span class="scroll-cue-text">Keşfetmek için kaydırın</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         6. HİZMETLER & ZANAAT (#hizmetler)
+         ========================================================= -->
+    <section id="hizmetler" class="section section--craft" data-bg-scene="craft">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">ZANAAT &amp; BAKIM</span>
+          <h2 class="section-title">Ustalık &amp; <span class="gold-text">Hizmet Menüsü</span></h2>
+          <p class="section-subtitle">
+            Her kesim yüz hattınıza, saç dokunuza ve stilinize göre sıfırdan tasarlanır.
+            İstediğiniz hizmetin üzerine dokunarak doğrudan randevu adımına geçebilirsiniz.
+          </p>
+        </header>
+
+        <div id="servicesShowcaseGrid" class="services-grid" aria-live="polite">
+          <!-- app.js tarafından salonConfig verilerinden render edilir -->
+        </div>
+
+        <p class="demo-footnote">
+          <span class="footnote-dot" aria-hidden="true"></span>
+          Gösterilen süre ve ücretler demo amaçlıdır; müşteri onayının ardından güncel fiyat listesi anında tanımlanır.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. ÖDÜLLÜ EKİP & BAŞARI (#ekip)
+         ========================================================= -->
+    <section id="ekip" class="section section--awards" data-bg-scene="awards">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">ÖDÜL &amp; EKİP</span>
+          <h2 class="section-title">Sahne Disipliniyle <span class="gold-text">Ödüllü Ekip</span></h2>
+          <p class="section-subtitle">
+            Yarışma podyumlarında kanıtlanmış teknik hâkimiyet, her gün koltuğunuzda aynı özen ve hassasiyetle buluşur.
+          </p>
+        </header>
+
+        <div class="award-banner glass-card">
+          <div class="award-banner-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.5 13l1.5 9-5-3-5 3 1.5-9" />
+            </svg>
+          </div>
+          <div class="award-banner-copy">
+            <span class="award-banner-kicker">RESMİ BAŞARI &amp; PRESTİJ</span>
+            <p class="award-banner-text">
+              <strong>Power Hair Fest 2</strong> &middot; Konya Esnaf ve Sanatkârlar Odaları Birliği
+            </p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="#randevu">Ustanı Seç</a>
+        </div>
+
+        <div id="barbersShowcaseGrid" class="barbers-grid" aria-live="polite">
+          <!-- app.js tarafından salonConfig verilerinden render edilir -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7.5 GOOGLE YORUMLARI & 4.9 ★ VİTRİNİ (#yorumlar)
+         ========================================================= -->
+    <section id="yorumlar" class="section section--reviews" data-bg-scene="awards">
+      <div class="container">
+        <div class="reviews-top-bar">
+          <header class="section-header reviews-header">
+            <span class="section-kicker">MÜŞTERİ DENEYİMLERİ</span>
+            <h2 class="section-title">Konya'nın <span class="gold-text">4.9&#9733; Güvenilir</span> Adresi</h2>
+            <p class="section-subtitle">
+              Gerçek misafirlerimizin saç kesimi, sakal bakımı ve beklemesiz randevu deneyimleri hakkında paylaştıkları yorumlar.
+            </p>
+          </header>
+
+          <div class="google-rating-panel glass-card">
+            <div id="googleRatingBadge" class="google-rating-badge" aria-label="Google değerlendirme puanı 4.9 üzerinden 5">
+              <span class="google-rating-score tabular">4.9</span>
+              <div class="google-rating-meta">
+                <span class="google-rating-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="google-rating-sub">Google Değerlendirmesi</span>
+              </div>
+            </div>
+            <a
+              class="btn btn-outline btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=Ravza+Erkek+Kuaf%C3%B6r%C3%BC+K%C4%B1l%C4%B1n%C3%A7arslan+Sel%C3%A7uklu+Konya"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>Google Haritalar'da İncele</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div id="reviewsGrid" class="reviews-grid" aria-live="polite">
+          <!-- app.js tarafından salonConfig.reviews verilerinden render edilir -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. ONLİNE RANDEVU SİSTEMİ (#randevu)
+         ========================================================= -->
+    <section id="randevu" class="section section--booking" data-bg-scene="awards">
+      <div class="container">
+        <header class="section-header section-header--compact">
+          <span class="section-kicker">ONLİNE RANDEVU</span>
+          <h2 class="section-title">Koltuğunuzu <span class="gold-text">Anında Ayırın</span></h2>
+          <p class="section-subtitle">
+            Dolu saatler sistem tarafından otomatik kilitlenir; çift randevu ve bekleme olmadan planlı hizmet alın.
+          </p>
+        </header>
+
+        <!-- Mod Sekmeleri -->
+        <div class="booking-mode-tabs" role="tablist" aria-label="Randevu işlemi seçimi">
+          <button
+            id="tabNewBooking"
+            type="button"
+            class="booking-mode-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="bookingWorkspace"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="17" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
+            </svg>
+            <span>Yeni Randevu Al</span>
+          </button>
+          <button
+            id="tabLookupBooking"
+            type="button"
+            class="booking-mode-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="lookupWorkspace"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" />
+            </svg>
+            <span>Randevumu Sorgula / İptal Et</span>
+          </button>
+        </div>
+
+        <!-- Randevu Sorgulama / İptal Et Çalışma Alanı (#lookupWorkspace) -->
+        <div id="lookupWorkspace" class="lookup-workspace glass-panel" role="tabpanel" aria-labelledby="tabLookupBooking" hidden>
+          <div class="lookup-head">
+            <span class="step-index tabular" aria-hidden="true">?</span>
+            <div>
+              <h3 class="step-title">Randevumu Sorgula / İptal Et</h3>
+              <p class="step-desc">
+                Randevu kodunuzu (ör. <strong>RVZ-4829</strong>) veya kayıtlı telefon numaranızı girerek aktif randevunuzu görüntüleyip tek tıkla iptal edebilirsiniz.
+              </p>
+            </div>
+          </div>
+
+          <form id="lookupForm" class="lookup-form" novalidate>
+            <div class="lookup-field">
+              <label for="lookupQueryInput" class="sr-only">Randevu kodu veya telefon numarası</label>
+              <input
+                id="lookupQueryInput"
+                name="query"
+                type="text"
+                placeholder="Örn: RVZ-4829 veya 0532 411 22 33"
+                autocomplete="off"
+                required
+              />
+            </div>
+            <button id="lookupSubmitBtn" type="submit" class="btn btn-gold btn-lg lookup-submit-btn">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.35-4.35" />
+              </svg>
+              <span>Randevumu Bul</span>
+            </button>
+          </form>
+
+          <div id="lookupResults" class="lookup-results" aria-live="polite">
+            <p class="lookup-hint">
+              Sorgulama sonucunuz burada listelenir. İptal edilen saatler canlı takvimde anında yeniden müsait hâle gelir.
+            </p>
+          </div>
+        </div>
+
+        <!-- Aktif Randevu Çalışma Alanı -->
+        <div id="bookingWorkspace" class="booking-workspace glass-panel" role="tabpanel" aria-labelledby="tabNewBooking">
+          <div class="booking-steps">
+            <!-- ADIM 01: Hizmet Seçimi -->
+            <div class="booking-step">
+              <div class="step-head">
+                <span class="step-index" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="6" cy="6" r="3" />
+                    <circle cx="6" cy="18" r="3" />
+                    <path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="step-title">Hizmet Seçin</h3>
+                  <p class="step-desc">Süre ve fiyat seçiminize göre müsait saatler otomatik hesaplanır.</p>
+                </div>
+              </div>
+              <div id="bookingServiceList" class="choice-grid choice-grid--services" role="radiogroup" aria-label="Hizmet seçimi">
+                <!-- app.js render -->
+              </div>
+            </div>
+
+            <!-- ADIM 02: Usta Seçimi -->
+            <div class="booking-step">
+              <div class="step-head">
+                <span class="step-index" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="step-title">Usta Seçin</h3>
+                  <p class="step-desc">Tercih ettiğiniz stilistin canlı günlük takvimini görüntüleyin.</p>
+                </div>
+              </div>
+              <div id="bookingBarberList" class="choice-grid choice-grid--barbers" role="radiogroup" aria-label="Usta seçimi">
+                <!-- app.js render -->
+              </div>
+            </div>
+
+            <!-- ADIM 03: Gün & Saat -->
+            <div class="booking-step">
+              <div class="step-head">
+                <span class="step-index" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="17" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="step-title">Gün &amp; Saat Belirleyin</h3>
+                  <p class="step-desc">Önümüzdeki 14 gün içinden uygun günü ve boş saat dilimini seçin.</p>
+                </div>
+              </div>
+
+              <div id="bookingDateRibbon" class="date-ribbon" role="listbox" aria-label="Tarih seçimi">
+                <!-- app.js render -->
+              </div>
+
+              <div id="bookingAvailabilityMeta" class="availability-meta" aria-live="polite">
+                <span class="availability-info">Tarih ve usta seçtiğinizde müsaitlik anlık olarak yenilenir.</span>
+                <span class="lock-badge">
+                  <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="11" width="16" height="10" rx="2" />
+                    <path d="M8 11V7a4 4 0 018 0v4" />
+                  </svg>
+                  Dolu saatler kilitlidir
+                </span>
+              </div>
+
+              <div id="bookingSlotGrid" class="slot-grid" role="group" aria-label="Saat seçimi">
+                <!-- app.js render -->
+              </div>
+
+              <div class="slot-legend" aria-label="Saat durumu açıklaması">
+                <span class="legend-item"><i class="legend-swatch legend-swatch--free"></i>Müsait</span>
+                <span class="legend-item"><i class="legend-swatch legend-swatch--selected"></i>Seçili</span>
+                <span class="legend-item"><i class="legend-swatch legend-swatch--booked"></i>DOLU</span>
+                <span class="legend-item"><i class="legend-swatch legend-swatch--disabled"></i>Süre Yetmez / Geçmiş</span>
+              </div>
+            </div>
+
+            <!-- ADIM 04: Bilgileriniz -->
+            <div class="booking-step booking-step--last">
+              <div class="step-head">
+                <span class="step-index" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="step-title">İletişim Bilgileriniz</h3>
+                  <p class="step-desc">Onay kodunuz ve WhatsApp özetiniz bu bilgilerle hazırlanır.</p>
+                </div>
+              </div>
+
+              <form id="bookingForm" class="booking-form" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="customerName">Ad Soyad <span class="req">*</span></label>
+                    <input
+                      id="customerName"
+                      name="customerName"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="Örn. Ahmet Yılmaz"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="customerPhone">Telefon Numarası <span class="req">*</span></label>
+                    <input
+                      id="customerPhone"
+                      name="customerPhone"
+                      type="tel"
+                      inputmode="tel"
+                      autocomplete="tel"
+                      placeholder="05XX XXX XX XX"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="customerNotes">Ustaya Notunuz <span class="opt">(İsteğe bağlı)</span></label>
+                  <textarea
+                    id="customerNotes"
+                    name="customerNotes"
+                    rows="3"
+                    placeholder="İstediğiniz kesim modeli, yanlar numarası veya özel bir talebiniz varsa yazabilirsiniz."
+                  ></textarea>
+                </div>
+
+                <div id="bookingError" class="form-error" role="alert" hidden></div>
+
+                <button id="bookingSubmitBtn" type="submit" class="btn btn-gold btn-lg btn-full submit-btn">
+                  <span>Randevuyu Onayla</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5" />
+                  </svg>
+                </button>
+                <p class="submit-hint">
+                  Onay sonrası randevu kodunuz ekranda oluşturulur ve Kuaför Paneli'ne anlık bildirim düşer.
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <!-- Sağ Sticky Canlı Özet -->
+          <aside id="bookingSummary" class="booking-summary" aria-label="Canlı randevu özeti">
+            <div class="summary-header">
+              <span class="summary-kicker">CANLI ÖZET</span>
+              <h3 class="summary-title">Randevu Biletiniz</h3>
+            </div>
+            <div id="summaryContent" class="summary-content" aria-live="polite">
+              <p class="summary-empty">
+                Hizmet, usta ve uygun saat seçiminiz burada anlık olarak görüntülenir.
+              </p>
+            </div>
+            <div class="summary-perks">
+              <div class="perk-line">
+                <span class="perk-dot" aria-hidden="true"></span>
+                <span>Anlık çakışma korumalı sistem</span>
+              </div>
+              <div class="perk-line">
+                <span class="perk-dot" aria-hidden="true"></span>
+                <span>Tek tıkla takvime ekleme (.ics)</span>
+              </div>
+              <div class="perk-line">
+                <span class="perk-dot" aria-hidden="true"></span>
+                <span>Kuaför paneline canlı düşen kayıt</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Onay Bileti (#bookingConfirmation) -->
+        <div id="bookingConfirmation" class="confirmation-ticket glass-panel" hidden aria-live="polite">
+          <div class="ticket-header">
+            <div class="ticket-status-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            </div>
+            <div>
+              <span class="ticket-kicker">RANDEVU ONAYLANDI</span>
+              <h3 class="ticket-title">Koltuğunuz Sizin İçin Ayrıldı</h3>
+            </div>
+          </div>
+
+          <div class="ticket-code-band">
+            <span class="ticket-code-label">RANDEVU KODUNUZ</span>
+            <strong id="confirmCode" class="ticket-code tabular">RVZ-0000</strong>
+          </div>
+
+          <div class="ticket-perforation" aria-hidden="true">
+            <span class="perf-notch perf-notch--left"></span>
+            <span class="perf-line"></span>
+            <span class="perf-notch perf-notch--right"></span>
+          </div>
+
+          <div id="confirmDetails" class="ticket-details">
+            <!-- app.js render -->
+          </div>
+
+          <div class="ticket-actions">
+            <a
+              id="confirmWhatsappBtn"
+              class="btn btn-whatsapp btn-lg"
+              href="https://wa.me/905061464157"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg>
+              <span>WhatsApp ile İlet</span>
+            </a>
+
+            <button id="confirmCalendarBtn" type="button" class="btn btn-outline btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="17" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
+              </svg>
+              <span>Takvime Ekle (.ics)</span>
+            </button>
+
+            <button id="newBookingBtn" type="button" class="btn btn-ghost btn-lg">
+              Yeni Randevu Al
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. İLETİŞİM & KARANLIK TEMA GOOGLE MAPS (#iletisim)
+         ========================================================= -->
+    <section id="iletisim" class="section section--contact" data-bg-scene="craft">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">İLETİŞİM &amp; KONUM</span>
+          <h2 class="section-title">Selçuklu'da <span class="gold-text">Bizi Ziyaret Edin</span></h2>
+          <p class="section-subtitle">
+            Güncel saç &amp; sakal tasarımlarımızı Instagram'dan takip edin, harita üzerinden tek tıkla yol tarifi alın.
+          </p>
+        </header>
+
+        <div class="contact-layout">
+          <!-- Sol Kolon: İletişim & Adres Kartı -->
+          <div class="contact-info-col">
+            <article class="contact-detail-panel glass-card">
+              <div class="contact-status-header">
+                <div id="contactOpenStatus" class="open-status-pill is-open" role="status" aria-live="polite">
+                  <span class="status-pulse" aria-hidden="true"></span>
+                  <span class="open-status-text">Şu An Açık &middot; 21:00'e Kadar</span>
+                </div>
+                <span class="contact-rating-mini tabular">4.9&#9733; Google</span>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-row-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div class="contact-row-body">
+                  <span class="contact-label">ADRES</span>
+                  <p class="contact-address-text">
+                    Kılınçarslan Mah. Adakale Cad. Antakya Sok. No:2 D:E, Selçuklu / Konya
+                  </p>
+                  <div class="contact-address-actions">
+                    <button id="copyAddressBtn" type="button" class="btn btn-outline btn-sm">
+                      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" />
+                        <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+                      </svg>
+                      <span>Adresi Kopyala</span>
+                    </button>
+                    <a
+                      id="mapsDirectionsBtn"
+                      class="btn btn-gold btn-sm"
+                      href="https://www.google.com/maps/search/?api=1&query=Ravza+Erkek+Kuaf%C3%B6r%C3%BC+K%C4%B1l%C4%B1n%C3%A7arslan+Sel%C3%A7uklu+Konya"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                      </svg>
+                      <span>Google Maps'te Yol Tarifi Al</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-divider"></div>
+
+              <div class="contact-mini-grid">
+                <div class="contact-row">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3 2" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-body">
+                    <span class="contact-label">ÇALIŞMA SAATLERİ</span>
+                    <p class="contact-row-value tabular">Pazartesi – Cumartesi &middot; 09:00 – 21:00</p>
+                    <span class="contact-row-sub">Pazar günleri kapalıdır</span>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                  </span>
+                  <div class="contact-row-body">
+                    <span class="contact-label">TELEFON</span>
+                    <a class="contact-phone-link tabular" href="tel:+905061464157">0 (506) 146 41 57</a>
+                    <span class="contact-row-sub">Arama ve WhatsApp hattı</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="contact-card glass-card contact-card--instagram contact-card--compact">
+              <div class="contact-ig-head">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">INSTAGRAM</span>
+                  <h3 class="contact-value">@ravzakuaforkonya</h3>
+                </div>
+              </div>
+              <p class="contact-note">
+                Fade geçişleri, makas kesim çalışmaları ve Power Hair Fest 2 sahne anları.
+              </p>
+              <a
+                class="btn btn-gold btn-sm"
+                href="https://www.instagram.com/ravzakuaforkonya/"
+                target="_blank"
+                rel="noopener"
+              >
+                Instagram'da Gör
+              </a>
+            </article>
+
+            <p class="demo-footnote contact-demo-note">
+              <span class="footnote-dot" aria-hidden="true"></span>
+              Konum, telefon ve çalışma saatleri gerçektir; hizmet fiyatları ve usta isimleri müşteri onayında güncellenir.
+            </p>
+          </div>
+
+          <!-- Sağ Kolon: Karanlık Tema Google Maps Embed -->
+          <div class="map-frame-wrap glass-card">
+            <div class="map-pin-badge">
+              <span class="map-pin-dot" aria-hidden="true"></span>
+              <span>Ravza Erkek Kuaförü &middot; Selçuklu, Konya</span>
+            </div>
+            <iframe
+              id="googleMapFrame"
+              class="google-map-frame"
+              title="Ravza Erkek Kuaförü Konya Konum Haritası"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+              src="https://maps.google.com/maps?q=Ravza%20Erkek%20Kuaf%C3%B6r%C3%BC%20K%C4%B1l%C4%B1n%C3%A7arslan%20Sel%C3%A7uklu%20Konya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#giris">
+          <span class="brand-emblem">
+            <img src="assets/logo-ravza.jpg" alt="Ravza Kuaför" width="44" height="44" loading="lazy" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">RAVZA KUAFÖR</span>
+            <span class="brand-city">KONYA &middot; ÖDÜLLÜ STÜDYO</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Kılınçarslan Mah. Adakale Cad. Antakya Sok. No:2 D:E, Selçuklu / Konya<br />
+          <a href="tel:+905061464157" class="tabular">0 (506) 146 41 57</a> &middot; Pzt – Cmt 09:00 – 21:00
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hızlı Bağlantılar</h4>
+        <ul>
+          <li><a href="#hizmetler">Hizmet Menüsü</a></li>
+          <li><a href="#ekip">Ödüllü Ekip</a></li>
+          <li><a href="#yorumlar">Google Yorumları</a></li>
+          <li><a href="#randevu">Online Randevu</a></li>
+          <li><a href="#iletisim">İletişim &amp; Konum</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Yönetim &amp; Deneyim</h4>
+        <ul>
+          <li><a href="panel.html">Kuaför Paneli</a></li>
+          <li>
+            <a href="https://www.instagram.com/ravzakuaforkonya/" target="_blank" rel="noopener">Instagram (@ravzakuaforkonya)</a>
+          </li>
+          <li>
+            <button id="replayIntroBtn" type="button" class="footer-replay-btn">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+              </svg>
+              <span>Açılışı Tekrar İzle</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footerYear">2027</span> Ravza Kuaför &middot; Konya. Tüm hakları saklıdır.</p>
+      <p class="footer-demo-tag">İnteraktif Online Randevu &amp; Yönetim Paneli Demosu</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       11. CANLI KUAFÖR BİLDİRİM ÖNİZLEMESİ (#barberAlertPreview)
+       ========================================================= -->
+  <aside
+    id="barberAlertPreview"
+    class="barber-alert"
+    role="status"
+    aria-live="polite"
+    hidden
+  >
+    <div class="barber-alert-head">
+      <span class="barber-alert-dot" aria-hidden="true"></span>
+      <span class="barber-alert-label">KUAFÖR PANELİ &middot; CANLI BİLDİRİM</span>
+      <button
+        id="barberAlertClose"
+        type="button"
+        class="barber-alert-close"
+        aria-label="Bildirimi kapat"
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div id="barberAlertBody" class="barber-alert-body"></div>
+    <div class="barber-alert-actions">
+      <a id="barberAlertPanelLink" class="btn btn-gold btn-sm" href="panel.html">
+        Panelde Gör
+      </a>
+    </div>
+  </aside>
+</body>
+</html>
